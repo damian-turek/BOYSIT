@@ -1,4 +1,34 @@
 {
+  "FeatureShowcase": {
+    "scrollHint": "Przewiń, aby odkryć więcej",
+    "navigation": "Przeglądaj funkcje",
+    "previous": "Poprzednia funkcja",
+    "next": "Następna funkcja",
+    "preview": "Interfejs aplikacji · przykładowe dane",
+    "items": {
+      "questions": {
+        "title": "Pytania rekrutacyjne",
+        "description": "Przeglądaj techniczne pytania rekrutacyjne z odpowiedziami, wyjaśnieniami i przykładami kodu."
+      },
+      "exams": {
+        "title": "Trening z fiszkami",
+        "description": "Ćwicz z zestawami fiszek. Odkrywaj odpowiedzi, oceniaj swoją wiedzę i przeglądaj wyniki."
+      },
+      "jobs": {
+        "title": "Job Tracker",
+        "description": "Zbieraj aplikacje, etapy rozmów, notatki i terminy kontaktu w jednym miejscu."
+      },
+      "filters": {
+        "title": "System filtrowania",
+        "description": "Wyszukuj pytania według tematu, technologii i poziomu trudności. Ćwicz umiejętności, których potrzebujesz."
+      },
+      "progress": {
+        "title": "Statystyki postępów",
+        "description": "Przeglądaj wyniki sesji: co już znasz, co rozumiesz częściowo i nad czym warto jeszcze popracować."
+      }
+    }
+  },
+
   "Loading": {
     "dashboard": "Wczytywanie panelu…",
     "questions": "Wczytywanie pytań…",
@@ -548,5 +578,61 @@
     "failedDescription": "Dostęp Pro nie został aktywowany. Sprawdź metodę płatności lub spróbuj ponownie.",
     "retryButton": "Sprawdź ponownie",
     "close": "Zamknij"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Polityka prywatności | PrepCode",
+    "title": "Polityka prywatności PrepCode",
+    "lastUpdated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
+    "sections": {
+      "s1Title": "1. Administrator danych osobowych",
+      "s1Body": "Administratorem danych osobowych przetwarzanych w związku z korzystaniem z serwisu PrepCode (\"Serwis\") jest [nazwa firmy / imię i nazwisko przedsiębiorcy], z siedzibą pod adresem [adres siedziby], NIP: [NIP] (\"Administrator\"). W sprawach związanych z ochroną danych osobowych można kontaktować się z Administratorem pod adresem e-mail: [adres e-mail kontaktowy].",
+      "s2Title": "2. Zakres przetwarzanych danych",
+      "s2Body": "Administrator przetwarza następujące kategorie danych osobowych: dane rejestracyjne i uwierzytelniające konta (adres e-mail, opcjonalnie imię lub nazwa wyświetlana, identyfikator użytkownika w systemie Supabase Auth oraz dostawca logowania); dane dotyczące aktywności edukacyjnej i korzystania z Serwisu (przeglądane i zapisane pytania rekrutacyjne, historia nauki, wyniki testów i egzaminów próbnych, wpisy w śledziku procesów rekrutacyjnych oraz preferencje językowe); dane rozliczeniowe i subskrypcyjne (status planu Free lub Pro, identyfikator klienta i subskrypcji w systemie Stripe, historia transakcji oraz dane do faktury, jeżeli zostały podane) – Administrator nie gromadzi ani nie przechowuje pełnych numerów kart płatniczych, które są przetwarzane bezpośrednio przez certyfikowanego operatora płatności Stripe; a także dane techniczne i dzienniki bezpieczeństwa (adres IP, identyfikator sesji, typ przeglądarki i znaczniki czasu żądań).",
+      "s3Title": "3. Cele i podstawy prawne przetwarzania",
+      "s3Body": "Dane osobowe przetwarzane są w następujących celach: założenie i prowadzenie konta użytkownika, udostępnianie bazy pytań rekrutacyjnych, zapisywanie postępów w nauce oraz obsługa subskrypcji Pro, tj. w celu wykonania umowy lub podjęcia działań przed jej zawarciem (art. 6 ust. 1 lit. b RODO); wystawianie dokumentów księgowych, prowadzenie rozliczeń podatkowych oraz obsługa reklamacji, tj. w celu wypełnienia obowiązków prawnych ciążących na Administratorze (art. 6 ust. 1 lit. c RODO); zapewnienie bezpieczeństwa teleinformatycznego Serwisu, wykrywanie nadużyć (w tym nieuprawnionego pobierania treści lub współdzielenia kont), dochodzenie lub obrona przed roszczeniami oraz prowadzenie zagregowanych statystyk działania aplikacji, tj. na podstawie prawnie uzasadnionego interesu Administratora (art. 6 ust. 1 lit. f RODO).",
+      "s4Title": "4. Odbiorcy danych i transfer poza EOG",
+      "s4Body": "Odbiorcami danych osobowych są wyłącznie podmioty przetwarzające działające na zlecenie Administratora na podstawie umów powierzenia przetwarzania danych: Supabase Inc. (uwierzytelnianie użytkowników oraz hosting bazy danych), Stripe Payments Europe, Ltd. / Stripe, Inc. (obsługa płatności elektronicznych i subskrypcji), dostawca infrastruktury chmurowej i hostingu aplikacji oraz podmioty świadczące obsługę księgową lub poczty elektronicznej. Administrator nie sprzedaje danych osobowych ani nie udostępnia ich podmiotom trzecim w celach marketingowych. W przypadku przekazywania danych poza Europejski Obszar Gospodarczy (w szczególności do Stanów Zjednoczonych w związku z korzystaniem z usług dostawców chmurowych) transfer odbywa się wyłącznie w oparciu o decyzję stwierdzającą odpowiedni stopień ochrony (EU-U.S. Data Privacy Framework) lub standardowe klauzule umowne przyjęte przez Komisję Europejską.",
+      "s5Title": "5. Okres przechowywania danych",
+      "s5Body": "Dane konta oraz zapisane postępy w nauce przechowywane są przez cały okres posiadania aktywnego konta w Serwisie, do momentu jego usunięcia przez użytkownika. Dane rozliczeniowe i księgowe przechowywane są przez okres 5 lat, licząc od końca roku kalendarzowego, w którym upłynął termin płatności podatku, zgodnie z przepisami Ordynacji podatkowej i ustawy o rachunkowości. Dzienniki bezpieczeństwa oraz dane niezbędne do obrony przed roszczeniami przechowywane są nie dłużej niż przez okres przedawnienia roszczeń wynikający z Kodeksu cywilnego.",
+      "s6Title": "6. Pliki cookies i pamięć lokalna przeglądarki",
+      "s6Body": "Serwis wykorzystuje wyłącznie ściśle niezbędne pliki cookies oraz mechanizmy pamięci lokalnej przeglądarki (localStorage), konieczne do utrzymania uwierzytelnionej sesji użytkownika (Supabase Auth), zapewnienia bezpieczeństwa połączenia oraz zapamiętania wybranego języka interfejsu. Korzystanie z tych plików jest niezbędne do prawidłowego świadczenia usługi drogą elektroniczną i nie wymaga uprzedniej zgody użytkownika. Serwis nie stosuje plików cookies o charakterze reklamowym ani śledzącym podmiotów trzecich.",
+      "s7Title": "7. Prawa osób, których dane dotyczą",
+      "s7Body": "Każdemu użytkownikowi przysługuje prawo dostępu do treści swoich danych osobowych, otrzymania ich kopii, ich sprostowania, usunięcia (\"prawo do bycia zapomnianym\"), ograniczenia przetwarzania, przenoszenia danych do innego administratora oraz wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie Administratora. Użytkownik może w każdej chwili samodzielnie usunąć swoje konto wraz ze wszystkimi powiązanymi danymi w ustawieniach profilu lub zgłosić odpowiednie żądanie drogą mailową. Użytkownikowi przysługuje również prawo wniesienia skargi do organu nadzorczego – Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).",
+      "s8Title": "8. Środki bezpieczeństwa",
+      "s8Body": "Administrator stosuje odpowiednie środki techniczne i organizacyjne zapewniające ochronę przetwarzanych danych, w tym szyfrowanie transmisji danych protokołem TLS/HTTPS, hashowanie poświadczeń dostępowych, izolację dostępu na poziomie wierszy bazy danych (Row Level Security) oraz ograniczenie dostępu wewnętrznego wyłącznie do osób posiadających stosowne upoważnienie.",
+      "s9Title": "9. Zmiany Polityki prywatności",
+      "s9Body": "Administrator zastrzega sobie prawo do aktualizacji niniejszej Polityki prywatności w przypadku zmian w funkcjonalności Serwisu, stosowanych technologiach lub obowiązujących przepisach prawa. O istotnych zmianach użytkownicy zostaną poinformowani z odpowiednim wyprzedzeniem drogą mailową lub poprzez wyraźny komunikat w Serwisie."
+    }
+  },
+  "TermsPage": {
+    "metaTitle": "Regulamin świadczenia usług | PrepCode",
+    "title": "Regulamin świadczenia usług PrepCode",
+    "lastUpdated": "Ostatnia aktualizacja: 7 grudnia 2026 r.",
+    "sections": {
+      "s1Title": "1. Postanowienia ogólne i definicje",
+      "s1Body": "Niniejszy Regulamin określa zasady i warunki korzystania z platformy internetowej PrepCode dostępnej pod adresem [adres domeny] (\"Serwis\"), prowadzonej przez [nazwa firmy / imię i nazwisko przedsiębiorcy], z siedzibą pod adresem [adres siedziby], NIP: [NIP], e-mail: [adres e-mail kontaktowy] (\"Usługodawca\"). Serwis stanowi platformę edukacyjną umożliwiającą przygotowanie do rozmów rekrutacyjnych poprzez dostęp do bazy pytań i odpowiedzi, modułu nauki i egzaminów próbnych oraz narzędzia do monitorowania procesów rekrutacyjnych. Wymagania techniczne niezbędne do korzystania z Serwisu obejmują urządzenie z dostępem do sieci Internet, aktualną przeglądarkę internetową obsługującą JavaScript i pliki cookies oraz aktywne konto poczty elektronicznej.",
+      "s2Title": "2. Rejestracja i konto użytkownika",
+      "s2Body": "Umowa o świadczenie usług drogą elektroniczną w zakresie prowadzenia konta zostaje zawarta z chwilą skutecznej rejestracji w Serwisie. Użytkownik zobowiązany jest do podania prawdziwych i aktualnych danych oraz zachowania poufności danych uwierzytelniających. Konto ma charakter osobisty i może być wykorzystywane wyłącznie przez jednego użytkownika – zabronione jest udostępnianie konta osobom trzecim, odsprzedaż dostępu oraz tworzenie wielu kont w celu obejścia limitów planu bezpłatnego.",
+      "s3Title": "3. Plany dostępu, subskrypcja i płatności",
+      "s3Body": "Serwis udostępnia bezpłatny plan Free o ograniczonym zakresie dostępu do materiałów edukacyjnych oraz odpłatny plan Pro w modelu subskrypcyjnym (miesięcznym lub innym wskazanym w cenniku), zapewniający pełny dostęp do funkcjonalności Serwisu. Aktualne ceny są podawane w Serwisie przed złożeniem zamówienia i zawierają wszystkie należne podatki. Obsługę płatności realizuje zewnętrzny dostawca Stripe. Subskrypcja Pro odnawia się automatycznie na kolejne okresy rozliczeniowe, chyba że użytkownik anuluje ją przed końcem bieżącego okresu. O planowanej zmianie cen subskrypcji Usługodawca informuje z co najmniej 14-dniowym wyprzedzeniem przed rozpoczęciem nowego okresu rozliczeniowego.",
+      "s4Title": "4. Prawo odstąpienia od umowy przez konsumenta",
+      "s4Body": "Użytkownik będący konsumentem (lub przedsiębiorcą na prawach konsumenta w rozumieniu art. 7aa ustawy o prawach konsumenta) może odstąpić od umowy zawartej na odległość w terminie 14 dni bez podania przyczyny, składając jednoznaczne oświadczenie na adres [adres e-mail kontaktowy]. Zgodnie z art. 38 ust. 1 pkt 13 ustawy o prawach konsumenta prawo odstąpienia od umowy nie przysługuje w odniesieniu do umów o dostarczanie treści cyfrowych niedostarczanych na nośniku materialnym, za które konsument jest zobowiązany do zapłaty ceny, jeżeli Usługodawca rozpoczął świadczenie za wyraźną i uprzednią zgodą konsumenta, który został poinformowany przed rozpoczęciem świadczenia, że po jego spełnieniu utraci prawo odstąpienia od umowy, i przyjął to do wiadomości, a Usługodawca przekazał konsumentowi potwierdzenie zawarcia umowy na trwałym nośniku.",
+      "s5Title": "5. Anulowanie subskrypcji",
+      "s5Body": "Użytkownik może w każdym momencie zrezygnować z odnawiania subskrypcji Pro bezpośrednio w ustawieniach konta poprzez panel zarządzania subskrypcją Stripe. Anulowanie wywołuje skutek na koniec bieżącego, opłaconego okresu rozliczeniowego – do tego czasu użytkownik zachowuje pełny dostęp do planu Pro, a kolejne opłaty nie są pobierane. Za niewykorzystaną część opłaconego okresu rozliczeniowego nie przysługuje zwrot proporcjonalny, z zastrzeżeniem bezwzględnie obowiązujących przepisów prawa.",
+      "s6Title": "6. Zasady korzystania z Serwisu i zakazane działania",
+      "s6Body": "Użytkownik zobowiązuje się korzystać z Serwisu zgodnie z prawem, dobrymi obyczajami oraz postanowieniami Regulaminu. W szczególności zabronione jest: automatyczne pobieranie, indeksowanie lub kopiowanie bazy pytań i odpowiedzi (web scraping, crawling, eksport masowy); wykorzystywanie treści Serwisu do trenowania modeli uczenia maszynowego lub tworzenia konkurencyjnych baz danych; publiczne rozpowszechnianie, publikowanie lub komercyjne udostępnianie materiałów z Serwisu; a także podejmowanie prób obchodzenia zabezpieczeń technicznych lub zakłócania ciągłości działania Serwisu.",
+      "s7Title": "7. Własność intelektualna",
+      "s7Body": "Wszelkie prawa autorskie majątkowe oraz prawa pokrewne do Serwisu jako całości, jego oprogramowania, struktury bazy danych, szaty graficznej, opracowań pytań rekrutacyjnych oraz wyjaśnień przysługują Usługodawcy lub podmiotom, z którymi Usługodawca zawarł stosowne umowy licencyjne. Z chwilą uzyskania dostępu do materiałów Usługodawca udziela użytkownikowi niewyłącznej, niezbywalnej i ograniczonej terytorialnie do okresu obowiązywania umowy licencji na korzystanie z treści wyłącznie na własny, niekomercyjny użytek edukacyjny. Nazwy firm, marek lub technologii wymienione w pytaniach mają charakter wyłącznie informacyjny i edukacyjny.",
+      "s8Title": "8. Odpowiedzialność i gwarancje",
+      "s8Body": "Usługodawca zobowiązuje się dostarczać usługi cyfrowe w sposób ciągły oraz zgodny z umową, podejmując niezwłoczne działania w razie wystąpienia usterek technicznych. Materiały zawarte w Serwisie mają charakter pomocniczy i edukacyjny – Usługodawca nie gwarantuje osiągnięcia określonego wyniku w procesie rekrutacyjnym ani uzyskania zatrudnienia. W relacjach z użytkownikami niebędącymi konsumentami odpowiedzialność Usługodawcy ograniczona jest do wysokości opłat faktycznie uiszczonych przez użytkownika w ciągu ostatnich 12 miesięcy przed wystąpieniem zdarzenia.",
+      "s9Title": "9. Zawieszenie dostępu i rozwiązanie umowy",
+      "s9Body": "Użytkownik może w każdej chwili rozwiązać umowę o prowadzenie konta poprzez jego trwałe usunięcie w ustawieniach profilu. Usługodawca może zawiesić dostęp do konta lub wypowiedzieć umowę ze skutkiem natychmiastowym w przypadku rażącego naruszenia Regulaminu – w szczególności udostępniania konta osobom trzecim, masowego kopiowania treści lub nadużyć płatniczych – po uprzednim wezwaniu użytkownika do zaprzestania naruszeń, chyba że charakter naruszenia wymaga natychmiastowej reakcji ze względów bezpieczeństwa.",
+      "s10Title": "10. Reklamacje i pozasądowe rozwiązywanie sporów",
+      "s10Body": "Reklamacje dotyczące działania Serwisu, dostępności treści cyfrowych lub rozliczeń można składać drogą elektroniczną na adres [adres e-mail kontaktowy]. W zgłoszeniu warto wskazać adres e-mail powiązany z kontem oraz opis nieprawidłowości. Usługodawca rozpatruje reklamację i udziela odpowiedzi na trwałym nośniku w terminie 14 dni od dnia jej otrzymania. Konsument ma możliwość skorzystania z pozasądowych sposobów rozpatrywania reklamacji i dochodzenia roszczeń, m.in. przed stałymi polubownymi sądami konsumenckimi przy Wojewódzkich Inspektorach Inspekcji Handlowej.",
+      "s11Title": "11. Zmiany Regulaminu",
+      "s11Body": "Usługodawca może dokonać zmiany Regulaminu z ważnych przyczyn, takich jak zmiana przepisów prawa, wdrożenie nowych funkcjonalności, zmiana zakresu dotychczasowych usług lub aktualizacja cennika. O proponowanych zmianach oraz dacie ich wejścia w życie użytkownicy zostaną poinformowani na trwałym nośniku (wiadomość e-mail) z co najmniej 14-dniowym wyprzedzeniem. W przypadku braku akceptacji zmian użytkownik ma prawo wypowiedzieć umowę przed dniem ich wejścia w życie.",
+      "s12Title": "12. Postanowienia końcowe",
+      "s12Body": "Prawem właściwym dla umów zawieranych na podstawie niniejszego Regulaminu jest prawo polskie, z zastrzeżeniem że wybór ten nie pozbawia konsumenta ochrony przyznanej mu na podstawie bezwzględnie obowiązujących przepisów prawa państwa jego zwykłego pobytu. Wszelkie spory wynikające z realizacji umowy rozstrzygane będą przez sąd powszechny właściwy według przepisów Kodeksu postępowania cywilnego."
+    }
   }
 }

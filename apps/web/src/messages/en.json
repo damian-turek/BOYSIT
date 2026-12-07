@@ -1,4 +1,34 @@
 {
+  "FeatureShowcase": {
+    "scrollHint": "Scroll to explore",
+    "navigation": "Explore features",
+    "previous": "Previous feature",
+    "next": "Next feature",
+    "preview": "Application interface · example data",
+    "items": {
+      "questions": {
+        "title": "Real Interview Questions",
+        "description": "Explore technical interview questions with reference answers, explanations and code examples."
+      },
+      "exams": {
+        "title": "Exam Training App",
+        "description": "Practise with flashcard decks. Reveal the answer, assess your understanding and review your results."
+      },
+      "jobs": {
+        "title": "Job Tracker",
+        "description": "Keep your applications, interview stages, notes and follow-up dates together."
+      },
+      "filters": {
+        "title": "Filtering System",
+        "description": "Find relevant questions by topic, technology and difficulty. Focus your practice on the skills you need."
+      },
+      "progress": {
+        "title": "Progress Statistics",
+        "description": "Review your exam results: what you know, what you partly understand and what needs more practice."
+      }
+    }
+  },
+
   "Loading": {
     "dashboard": "Loading your dashboard…",
     "questions": "Loading questions…",
@@ -548,5 +578,62 @@
     "failedDescription": "Pro access was not activated. Check your payment method or try checkout again.",
     "retryButton": "Check again",
     "close": "Close"
+  },
+
+  "PrivacyPage": {
+    "metaTitle": "Privacy Policy | PrepCode",
+    "title": "PrepCode Privacy Policy",
+    "lastUpdated": "Last updated: December 7, 2026",
+    "sections": {
+      "s1Title": "1. Data Controller",
+      "s1Body": "The controller of personal data processed in connection with the PrepCode platform (the \"Service\") is [company / business name], with its registered office at [registered address], Tax ID (NIP): [VAT / Tax ID] (the \"Controller\"). For all matters concerning personal data protection, you may contact the Controller via email at: [contact email address].",
+      "s2Title": "2. Categories of Data We Collect",
+      "s2Body": "The Controller processes the following categories of personal data: account registration and authentication data (email address, optional first name or display name, Supabase Auth user identifier, and authentication provider metadata); learning activity and Service usage data (viewed and bookmarked interview questions, study progress, practice test and mock exam scores, job application tracker entries, and interface language preferences); billing and subscription data (Free or Pro plan status, Stripe customer and subscription identifiers, transaction history, and invoicing details where provided) – the Controller neither collects nor stores full payment card numbers, which are processed directly by PCI-DSS compliant payment processor Stripe; as well as technical and security logs (IP address, session identifier, browser type, and request timestamps).",
+      "s3Title": "3. Purposes and Legal Bases for Processing",
+      "s3Body": "Personal data is processed for the following purposes: creating and maintaining your user account, providing access to the interview question bank, saving study progress, and managing Pro subscriptions, i.e., performance of a contract or taking steps prior to entering into a contract (Article 6(1)(b) GDPR); issuing accounting documents, fulfilling tax obligations, and handling complaints, i.e., compliance with legal obligations to which the Controller is subject (Article 6(1)(c) GDPR); and ensuring IT security of the Service, preventing abuse (including unauthorized scraping or account sharing), establishing, exercising, or defending legal claims, and compiling aggregated service performance analytics, i.e., on the basis of the Controller's legitimate interests (Article 6(1)(f) GDPR).",
+      "s4Title": "4. Data Recipients and International Transfers",
+      "s4Body": "Personal data is shared exclusively with trusted processors acting on behalf of the Controller under data processing agreements: Supabase Inc. (user authentication and database hosting), Stripe Payments Europe, Ltd. / Stripe, Inc. (electronic payment and subscription processing), cloud infrastructure and application hosting providers, and accounting or email delivery service providers. The Controller does not sell personal data or disclose it to third parties for third-party marketing purposes. Where personal data is transferred outside the European Economic Area (in particular to the United States in connection with cloud infrastructure providers), transfers are safeguarded by European Commission adequacy decisions (such as the EU-U.S. Data Privacy Framework) or European Commission Standard Contractual Clauses.",
+      "s5Title": "5. Data Retention",
+      "s5Body": "Account data and saved learning progress are retained for the duration of your active account in the Service until you delete your account. Billing and accounting records are retained for 5 years from the end of the calendar year in which the tax payment deadline expired, in accordance with applicable tax and accounting statutes. Security logs and records required for the defense against legal claims are retained no longer than the statutory limitation period for claims.",
+      "s6Title": "6. Cookies and Local Storage",
+      "s6Body": "The Service uses only strictly necessary cookies and browser local storage mechanisms (localStorage) required to maintain your authenticated session (Supabase Auth), ensure connection security, and remember your selected interface language. These mechanisms are strictly necessary to provide the digital service requested by you and do not require prior consent. The Service does not use third-party advertising or cross-site tracking cookies.",
+      "s7Title": "7. Your Data Protection Rights",
+      "s7Body": "Every user has the right to request access to their personal data, obtain a copy thereof, rectify inaccurate data, request erasure (\"right to be forgotten\"), restrict processing, receive data in a portable format, and object to processing based on the Controller's legitimate interests. You may permanently delete your account and all associated data at any time in your profile settings or submit a request via email. You also have the right to lodge a complaint with a supervisory authority – in Poland, the President of the Personal Data Protection Office (Urząd Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warsaw).",
+      "s8Title": "8. Data Security Measures",
+      "s8Body": "The Controller implements appropriate technical and organizational measures to protect personal data, including TLS/HTTPS encryption in transit, cryptographic credential hashing, database-level Row Level Security (RLS) access controls, and strict internal access restrictions limited to authorized personnel.",
+      "s9Title": "9. Updates to This Privacy Policy",
+      "s9Body": "The Controller reserves the right to update this Privacy Policy to reflect changes in Service functionality, underlying technologies, or applicable laws. Users will be notified of material updates in advance via email or a prominent notice within the Service."
+    }
+  },
+  "TermsPage": {
+    "metaTitle": "Terms of Service | PrepCode",
+    "title": "PrepCode Terms of Service",
+    "lastUpdated": "Last updated: December 7, 2026",
+    "sections": {
+      "s1Title": "1. General Provisions and Definitions",
+      "s1Body": "These Terms of Service set forth the rules and conditions for using the PrepCode online platform available at [domain address] (the \"Service\"), operated by [company / business name], with its registered office at [registered address], Tax ID (NIP): [VAT / Tax ID], email: [contact email address] (the \"Provider\"). The Service is an educational platform designed to help users prepare for job interviews through an interview question and answer bank, study and mock exam modes, and job application tracking tools. Minimum technical requirements to use the Service include an internet-connected device, an up-to-date web browser with JavaScript and cookies enabled, and an active email account.",
+      "s2Title": "2. Registration and User Accounts",
+      "s2Body": "An agreement for the electronic provision of account services is concluded upon completing registration in the Service. You agree to provide accurate and up-to-date information and to maintain the confidentiality of your login credentials. Each account is strictly personal and may be used solely by one individual – sharing account credentials with third parties, reselling access, or creating multiple accounts to circumvent Free plan limits is prohibited.",
+      "s3Title": "3. Access Plans, Subscriptions, and Payments",
+      "s3Body": "The Service offers a free plan (Free) with limited access to educational materials and a paid subscription plan (Pro) billed on a recurring basis (monthly or as otherwise stated on the pricing page), granting full access to Service features. Current prices are displayed in the Service prior to checkout and include all applicable taxes. Payments are processed by an external payment provider, Stripe. The Pro subscription renews automatically for successive billing periods unless canceled prior to the end of the current period. The Provider will notify users of any upcoming price changes at least 14 days before the start of the new billing cycle.",
+      "s4Title": "4. Consumer Right of Withdrawal",
+      "s4Body": "A user acting as a consumer (or a sole proprietor entitled to consumer protection under Article 7aa of the Polish Consumer Rights Act) may withdraw from a distance contract within 14 days without giving any reason by sending an unequivocal statement to [contact email address]. Pursuant to Article 38(1)(13) of the Polish Consumer Rights Act (and Article 16(m) of EU Directive 2011/83/EU), the right of withdrawal does not apply to contracts for the supply of digital content not supplied on a tangible medium for which the consumer is liable to pay a price, where performance has begun with the consumer's prior express consent and acknowledgment that they thereby lose their right of withdrawal, and the Provider has provided confirmation of the contract on a durable medium.",
+      "s5Title": "5. Subscription Cancellation",
+      "s5Body": "You may cancel your Pro subscription renewal at any time directly in your account settings via the Stripe billing management portal. Cancellation takes effect at the end of the current paid billing period – until that date, you retain full access to the Pro plan and no further charges will be billed. No pro-rata refunds are issued for the unused portion of an already paid billing period, unless required by mandatory statutory provisions.",
+      "s6Title": "6. Acceptable Use and Prohibited Conduct",
+      "s6Body": "You agree to use the Service in compliance with applicable law, good practices, and these Terms. In particular, you must not: automatically extract, scrape, crawl, or bulk-export the question and answer database; use Service content to train machine learning or artificial intelligence models or build competing datasets; publicly distribute, republish, or commercially exploit materials from the Service; or attempt to bypass technical security measures or disrupt Service availability.",
+      "s7Title": "7. Intellectual Property",
+      "s7Body": "All copyright and related rights in the Service as a whole, its software, database structure, visual design, interview question write-ups, and explanations belong to the Provider or its licensors. Upon being granted access to the materials, the Provider grants you a non-exclusive, non-transferable license, limited to the duration of the agreement, to use the content solely for your personal, non-commercial educational purposes. Company, brand, or technology names referenced in study materials are used strictly for informational and educational context.",
+      "s8Title": "8. Liability and Service Conformity",
+      "s8Body": "The Provider undertakes to supply digital services continuously and in conformity with the contract, taking prompt remedial action in the event of technical faults. Materials available in the Service are provided for educational and preparatory purposes only – the Provider does not guarantee any specific interview outcome or employment offer. In relations with business users who do not qualify for consumer protection, the Provider's total liability is limited to the fees actually paid by the user during the 12 months preceding the event giving rise to liability.",
+      "s9Title": "9. Suspension and Termination",
+      "s9Body": "You may terminate the account agreement at any time by permanently deleting your account in your profile settings. The Provider may suspend account access or terminate the agreement with immediate effect in the event of a material breach of these Terms – in particular account sharing, bulk content scraping, or payment fraud – after prior notice requesting cessation of the breach, unless immediate action is necessary for security reasons.",
+      "s10Title": "10. Complaints and Out-of-Court Dispute Resolution",
+      "s10Body": "Complaints regarding the operation of the Service, conformity of digital content, or billing may be submitted electronically to [contact email address]. Please include the email address associated with your account and a description of the issue. The Provider will review the complaint and respond on a durable medium within 14 days of receipt. Consumers may also use out-of-court complaint and redress mechanisms, including permanent consumer arbitration courts operating alongside Voivodeship Inspectorates of Trade Inspection.",
+      "s11Title": "11. Amendments to These Terms",
+      "s11Body": "The Provider may amend these Terms for valid reasons, such as changes in applicable laws, introduction of new features, modifications to existing services, or pricing updates. Users will be notified of proposed amendments and their effective date on a durable medium (via email) at least 14 days in advance. If you do not accept the amended Terms, you may terminate the agreement before they take effect.",
+      "s12Title": "12. Final Provisions",
+      "s12Body": "Contracts concluded under these Terms are governed by the laws of Poland, provided that such choice of law does not deprive a consumer of the protection afforded by mandatory provisions of the law of their country of habitual residence. Any disputes arising out of or in connection with the agreement shall be resolved by the competent common court in accordance with applicable rules of civil procedure."
+    }
   }
 }
